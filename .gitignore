@@ -1,1 +1,5 @@
 node_modules
+# Secrets: copy credentials.example.json to credentials.json
+auth/credentials.json
+auth/token.json
+.env
