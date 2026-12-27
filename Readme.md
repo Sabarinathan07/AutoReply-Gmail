@@ -21,6 +21,10 @@ Follow the link [developers.google.com](https://developers.google.com/gmail/api/
     node index.js
 ```
 
+## Deployment
+
+Not deployed yet. See [DEPLOY.md](DEPLOY.md) for the plan and the changes needed first.
+
 ## References
 
 * https://developers.google.com/gmail/api/quickstart/nodejs
